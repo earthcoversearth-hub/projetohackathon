@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#182554">
+  <meta name="description" content="Sistema de apoio ao 1º Hackathon do Curso — IFPR Campus Pinhais.">
+  <title>Hackathon IFPR | Sistema de apoio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" data-nav="home" aria-label="Página inicial">
+      <span class="brand-mark">H</span>
+      <span class="brand-copy"><strong>HACKATHON</strong><small>IFPR · CAMPUS PINHAIS</small></span>
+    </a>
+    <nav id="navigation" class="navigation" aria-label="Navegação principal"></nav>
+    <div id="account-area" class="account-area"></div>
+  </header>
+
+  <main id="main" class="main-content">
+    <div class="loading-state"><span class="spinner"></span><p>Preparando o sistema…</p></div>
+  </main>
+
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <footer class="site-footer">
+    <span>Projeto acadêmico · Engenharia de Software I</span>
+    <span>IFPR Campus Pinhais</span>
+  </footer>
+</body>
+</html>

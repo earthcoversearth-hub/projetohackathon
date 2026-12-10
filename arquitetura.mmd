@@ -1,0 +1,13 @@
+flowchart LR
+    visitante[Participante / Jurado / Público / Organização]
+    browser[Aplicação Web\nHTML + CSS + JavaScript]
+    auth[Supabase Auth\nLogin e sessão]
+    api[Supabase API + RLS\nRegras de acesso]
+    db[(PostgreSQL\nEquipes, integrantes, agenda, avisos, notas)]
+    hosting[Cloudflare Pages\nHospedagem estática]
+
+    visitante --> browser
+    hosting --> browser
+    browser <--> auth
+    browser <--> api
+    api <--> db
